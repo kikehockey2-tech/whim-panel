@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-11-28T13:49:06.342303+00:00",
+ "generated_at": "2026-11-28T21:28:51.544045+00:00",
  "today_local": "2026-11-28",
  "dailySales": {
   "2026-10-13": {
    "kind": "local",
-   "total": 1135,
+   "total": 900,
    "items": [
     {
-     "n": "Nieve mediana",
-     "q": 7,
-     "r": 350
+     "n": "Elote Mediano",
+     "q": 4,
+     "r": 260
     },
     {
-     "n": "Elote Mediano",
+     "n": "Nieve mediana",
      "q": 5,
-     "r": 325
+     "r": 250
     },
     {
      "n": "Whimix Elote Bowl",
@@ -28,11 +28,6 @@
     },
     {
      "n": "Elote Grande",
-     "q": 1,
-     "r": 70
-    },
-    {
-     "n": "Smoothie Limon/Fresa",
      "q": 1,
      "r": 70
     }
