@@ -1,18 +1,7 @@
 {
- "generated_at": "2026-11-29T02:30:41.172110+00:00",
- "today_local": "2026-11-28",
+ "generated_at": "2026-11-29T10:58:32.867249+00:00",
+ "today_local": "2026-11-29",
  "dailySales": {
-  "2026-10-13": {
-   "kind": "local",
-   "total": 70,
-   "items": [
-    {
-     "n": "Elote Grande",
-     "q": 1,
-     "r": 70
-    }
-   ]
-  },
   "2026-10-14": {
    "kind": "local",
    "total": 1500,
@@ -1187,12 +1176,12 @@
  },
  "todaySales": {},
  "trend": [
-  14020,
   1145,
   455,
   755,
   905,
   895,
+  0,
   0
  ],
  "trendTags": [
@@ -1201,7 +1190,7 @@
   null,
   null,
   null,
-  null,
+  "cerrado",
   "cerrado"
  ],
  "weeklySales": {
