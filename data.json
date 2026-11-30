@@ -1,30 +1,15 @@
 {
- "generated_at": "2026-11-30T10:10:21.630815+00:00",
+ "generated_at": "2026-11-30T23:22:59.338098+00:00",
  "today_local": "2026-11-30",
  "dailySales": {
   "2026-10-15": {
    "kind": "local",
-   "total": 1070,
+   "total": 355,
    "items": [
     {
      "n": "Whimix Elote Bowl",
-     "q": 5,
-     "r": 425
-    },
-    {
-     "n": "Elote Mediano",
-     "q": 3,
-     "r": 195
-    },
-    {
-     "n": "Nieve mediana",
-     "q": 3,
-     "r": 150
-    },
-    {
-     "n": "Whimix Fruit Bowl",
      "q": 2,
-     "r": 140
+     "r": 170
     },
     {
      "n": "Smoothie Limon/Fresa",
@@ -32,14 +17,14 @@
      "r": 70
     },
     {
-     "n": "nieve grande",
+     "n": "Elote Mediano",
      "q": 1,
-     "r": 70
+     "r": 65
     },
     {
-     "n": "Agua Natural",
+     "n": "Nieve mediana",
      "q": 1,
-     "r": 20
+     "r": 50
     }
    ]
   },
@@ -1126,9 +1111,28 @@
      "r": 20
     }
    ]
+  },
+  "2026-11-30": {
+   "kind": "local",
+   "total": 175,
+   "items": [
+    {
+     "n": "Coca cola",
+     "q": 3,
+     "r": 90
+    },
+    {
+     "n": "Whimix Elote Bowl",
+     "q": 1,
+     "r": 85
+    }
+   ]
   }
  },
- "todaySales": {},
+ "todaySales": {
+  "whimix_elote": 1,
+  "coca_cola": 3
+ },
  "trend": [
   455,
   755,
@@ -1136,7 +1140,7 @@
   895,
   0,
   0,
-  0
+  175
  ],
  "trendTags": [
   null,
