@@ -1,561 +1,15 @@
 {
- "generated_at": "2026-12-02T10:28:22.711922+00:00",
- "today_local": "2026-12-02",
+ "generated_at": "2026-12-22T23:25:19.856341+00:00",
+ "today_local": "2026-12-22",
  "dailySales": {
-  "2026-10-19": {
-   "kind": "local",
-   "total": 825,
-   "items": [
-    {
-     "n": "Whimix Elote Bowl",
-     "q": 6,
-     "r": 510
-    },
-    {
-     "n": "Elote Grande",
-     "q": 2,
-     "r": 140
-    },
-    {
-     "n": "Smoothie Mangonada",
-     "q": 1,
-     "r": 75
-    },
-    {
-     "n": "Whimix Fruit Bowl",
-     "q": 1,
-     "r": 70
-    },
-    {
-     "n": "Coca cola",
-     "q": 1,
-     "r": 30
-    }
-   ]
-  },
-  "2026-10-20": {
-   "kind": "local",
-   "total": 465,
-   "items": [
-    {
-     "n": "Elote Grande",
-     "q": 2,
-     "r": 140
-    },
-    {
-     "n": "Elote Mediano",
-     "q": 2,
-     "r": 130
-    },
-    {
-     "n": "Whimix Elote Bowl",
-     "q": 1,
-     "r": 85
-    },
-    {
-     "n": "Whimix Fruit Bowl",
-     "q": 1,
-     "r": 70
-    },
-    {
-     "n": "Agua Natural",
-     "q": 2,
-     "r": 40
-    }
-   ]
-  },
-  "2026-10-21": {
-   "kind": "local",
-   "total": 855,
-   "items": [
-    {
-     "n": "Whimix Elote Bowl",
-     "q": 4,
-     "r": 340
-    },
-    {
-     "n": "Elote Grande",
-     "q": 3,
-     "r": 210
-    },
-    {
-     "n": "Elote Mediano",
-     "q": 3,
-     "r": 195
-    },
-    {
-     "n": "Smoothie Mangonada",
-     "q": 1,
-     "r": 70
-    },
-    {
-     "n": "Agua Natural",
-     "q": 2,
-     "r": 40
-    }
-   ]
-  },
-  "2026-10-22": {
-   "kind": "local",
-   "total": 665,
-   "items": [
-    {
-     "n": "Elote Mediano",
-     "q": 5,
-     "r": 325
-    },
-    {
-     "n": "Whimix Elote Bowl",
-     "q": 2,
-     "r": 170
-    },
-    {
-     "n": "Nieve mediana",
-     "q": 2,
-     "r": 100
-    },
-    {
-     "n": "Smoothie Mangonada",
-     "q": 1,
-     "r": 70
-    }
-   ]
-  },
-  "2026-10-23": {
-   "kind": "local",
-   "total": 520,
-   "items": [
-    {
-     "n": "Whimix Elote Bowl",
-     "q": 4,
-     "r": 340
-    },
-    {
-     "n": "Elote Grande",
-     "q": 1,
-     "r": 70
-    },
-    {
-     "n": "Coca cola",
-     "q": 2,
-     "r": 60
-    },
-    {
-     "n": "Nieve mediana",
-     "q": 1,
-     "r": 50
-    }
-   ]
-  },
-  "2026-10-26": {
-   "kind": "local",
-   "total": 705,
-   "items": [
-    {
-     "n": "Elote Grande",
-     "q": 3,
-     "r": 210
-    },
-    {
-     "n": "Elote Mediano",
-     "q": 3,
-     "r": 195
-    },
-    {
-     "n": "Whimix Elote Bowl",
-     "q": 2,
-     "r": 170
-    },
-    {
-     "n": "Agua Natural",
-     "q": 4,
-     "r": 80
-    },
-    {
-     "n": "Nieve mediana",
-     "q": 1,
-     "r": 50
-    }
-   ]
-  },
-  "2026-10-27": {
-   "kind": "local",
-   "total": 1290,
-   "items": [
-    {
-     "n": "Whimix Elote Bowl",
-     "q": 7,
-     "r": 595
-    },
-    {
-     "n": "Elote Mediano",
-     "q": 4,
-     "r": 260
-    },
-    {
-     "n": "Smoothie Mangonada",
-     "q": 3,
-     "r": 225
-    },
-    {
-     "n": "nieve grande",
-     "q": 2,
-     "r": 140
-    },
-    {
-     "n": "Agua Natural",
-     "q": 2,
-     "r": 40
-    },
-    {
-     "n": "Coca cola",
-     "q": 1,
-     "r": 30
-    }
-   ]
-  },
-  "2026-10-28": {
-   "kind": "local",
-   "total": 465,
-   "items": [
-    {
-     "n": "Elote Grande",
-     "q": 3,
-     "r": 210
-    },
-    {
-     "n": "Elote Mediano",
-     "q": 2,
-     "r": 130
-    },
-    {
-     "n": "Whimix Elote Bowl",
-     "q": 1,
-     "r": 85
-    },
-    {
-     "n": "Agua Natural",
-     "q": 2,
-     "r": 40
-    }
-   ]
-  },
-  "2026-10-29": {
-   "kind": "local",
-   "total": 665,
-   "items": [
-    {
-     "n": "Whimix Elote Bowl",
-     "q": 3,
-     "r": 255
-    },
-    {
-     "n": "Smoothie Mangonada",
-     "q": 2,
-     "r": 140
-    },
-    {
-     "n": "Elote Mediano",
-     "q": 2,
-     "r": 130
-    },
-    {
-     "n": "nieve grande",
-     "q": 1,
-     "r": 70
-    },
-    {
-     "n": "Agua Natural",
-     "q": 2,
-     "r": 40
-    },
-    {
-     "n": "Coca cola",
-     "q": 1,
-     "r": 30
-    }
-   ]
-  },
-  "2026-10-30": {
-   "kind": "local",
-   "total": 40,
-   "items": [
-    {
-     "n": "Agua Natural",
-     "q": 2,
-     "r": 40
-    }
-   ]
-  },
-  "2026-10-31": {
-   "kind": "mercadito",
-   "total": 11740,
-   "items": [
-    {
-     "n": "Whimix Bowl M",
-     "q": 41,
-     "r": 4060
-    },
-    {
-     "n": "Suerito M",
-     "q": 26,
-     "r": 2600
-    },
-    {
-     "n": "Elote Mediano M",
-     "q": 36,
-     "r": 2520
-    },
-    {
-     "n": "Elote Grande M",
-     "q": 23,
-     "r": 1840
-    },
-    {
-     "n": "Smoothie Mangonada M",
-     "q": 7,
-     "r": 630
-    },
-    {
-     "n": "Smoothie Fresa M",
-     "q": 1,
-     "r": 90
-    }
-   ]
-  },
-  "2026-11-01": {
-   "kind": "mercadito",
-   "total": 22870,
-   "items": [
-    {
-     "n": "Whimix Bowl M",
-     "q": 96,
-     "r": 9600
-    },
-    {
-     "n": "Elote Grande M",
-     "q": 55,
-     "r": 4400
-    },
-    {
-     "n": "Suerito M",
-     "q": 32,
-     "r": 3200
-    },
-    {
-     "n": "Elote Mediano M",
-     "q": 45,
-     "r": 3150
-    },
-    {
-     "n": "Smoothie Mangonada M",
-     "q": 25,
-     "r": 2250
-    },
-    {
-     "n": "Smoothie Fresa M",
-     "q": 3,
-     "r": 270
-    }
-   ]
-  },
-  "2026-11-02": {
-   "kind": "local",
-   "total": 1055,
-   "items": [
-    {
-     "n": "Whimix Elote Bowl",
-     "q": 4,
-     "r": 340
-    },
-    {
-     "n": "Elote Mediano",
-     "q": 5,
-     "r": 325
-    },
-    {
-     "n": "Coca cola",
-     "q": 4,
-     "r": 120
-    },
-    {
-     "n": "Agua Natural",
-     "q": 4,
-     "r": 80
-    },
-    {
-     "n": "Whimix Fruit Bowl",
-     "q": 1,
-     "r": 70
-    },
-    {
-     "n": "Elote Grande",
-     "q": 1,
-     "r": 70
-    },
-    {
-     "n": "Nieve mediana",
-     "q": 1,
-     "r": 50
-    }
-   ]
-  },
-  "2026-11-03": {
-   "kind": "local",
-   "total": 1035,
-   "items": [
-    {
-     "n": "Elote Mediano",
-     "q": 4,
-     "r": 260
-    },
-    {
-     "n": "Whimix Elote Bowl",
-     "q": 3,
-     "r": 255
-    },
-    {
-     "n": "Elote Grande",
-     "q": 3,
-     "r": 210
-    },
-    {
-     "n": "Nieve mediana",
-     "q": 3,
-     "r": 150
-    },
-    {
-     "n": "Coca cola",
-     "q": 4,
-     "r": 120
-    },
-    {
-     "n": "Agua Natural",
-     "q": 2,
-     "r": 40
-    }
-   ]
-  },
-  "2026-11-04": {
-   "kind": "local",
-   "total": 1290,
-   "items": [
-    {
-     "n": "Whimix Elote Bowl",
-     "q": 5,
-     "r": 425
-    },
-    {
-     "n": "Nieve mediana",
-     "q": 6,
-     "r": 300
-    },
-    {
-     "n": "Smoothie Mangonada",
-     "q": 3,
-     "r": 215
-    },
-    {
-     "n": "Elote Grande",
-     "q": 3,
-     "r": 210
-    },
-    {
-     "n": "Smoothie Limon/Fresa",
-     "q": 1,
-     "r": 70
-    },
-    {
-     "n": "Agua Natural",
-     "q": 2,
-     "r": 40
-    },
-    {
-     "n": "Coca cola",
-     "q": 1,
-     "r": 30
-    }
-   ]
-  },
-  "2026-11-05": {
-   "kind": "local",
-   "total": 1345,
-   "items": [
-    {
-     "n": "Whimix Elote Bowl",
-     "q": 3,
-     "r": 255
-    },
-    {
-     "n": "Elote Grande",
-     "q": 3,
-     "r": 210
-    },
-    {
-     "n": "Nieve mediana",
-     "q": 4,
-     "r": 200
-    },
-    {
-     "n": "Whimix Fruit Bowl",
-     "q": 2,
-     "r": 140
-    },
-    {
-     "n": "Coca cola",
-     "q": 4,
-     "r": 120
-    },
-    {
-     "n": "Agua Natural",
-     "q": 4,
-     "r": 80
-    },
-    {
-     "n": "Frappe Cafe",
-     "q": 1,
-     "r": 75
-    },
-    {
-     "n": "Smoothie Limon/Fresa",
-     "q": 1,
-     "r": 70
-    },
-    {
-     "n": "Smoothie Mangonada",
-     "q": 1,
-     "r": 70
-    },
-    {
-     "n": "Elote Mediano",
-     "q": 1,
-     "r": 65
-    },
-    {
-     "n": "nieve grande",
-     "q": 1,
-     "r": 60
-    }
-   ]
-  },
   "2026-11-06": {
    "kind": "local",
-   "total": 275,
+   "total": 85,
    "items": [
     {
      "n": "Whimix Elote Bowl",
-     "q": 2,
-     "r": 170
-    },
-    {
-     "n": "Elote Mediano",
      "q": 1,
-     "r": 65
-    },
-    {
-     "n": "Agua Natural",
-     "q": 2,
-     "r": 40
+     "r": 85
     }
    ]
   },
@@ -1106,39 +560,268 @@
      "r": 70
     }
    ]
+  },
+  "2026-12-02": {
+   "kind": "local",
+   "total": 1125,
+   "items": [
+    {
+     "n": "Whimix Elote Bowl",
+     "q": 9,
+     "r": 765
+    },
+    {
+     "n": "Elote Mediano",
+     "q": 4,
+     "r": 260
+    },
+    {
+     "n": "Nieve mediana",
+     "q": 2,
+     "r": 100
+    }
+   ]
+  },
+  "2026-12-03": {
+   "kind": "local",
+   "total": 275,
+   "items": [
+    {
+     "n": "Elote Mediano",
+     "q": 2,
+     "r": 130
+    },
+    {
+     "n": "Smoothie Berries",
+     "q": 1,
+     "r": 75
+    },
+    {
+     "n": "Elote Grande",
+     "q": 1,
+     "r": 70
+    }
+   ]
+  },
+  "2026-12-04": {
+   "kind": "local",
+   "total": 625,
+   "items": [
+    {
+     "n": "Whimix Elote Bowl",
+     "q": 3,
+     "r": 255
+    },
+    {
+     "n": "Nieve mediana",
+     "q": 2,
+     "r": 100
+    },
+    {
+     "n": "Smoothie Piñacoco",
+     "q": 1,
+     "r": 75
+    },
+    {
+     "n": "Smoothie Limon/Fresa",
+     "q": 1,
+     "r": 70
+    },
+    {
+     "n": "Elote Mediano",
+     "q": 1,
+     "r": 65
+    },
+    {
+     "n": "nieve grande",
+     "q": 1,
+     "r": 60
+    }
+   ]
+  },
+  "2026-12-05": {
+   "kind": "mercadito",
+   "total": 9150,
+   "items": [
+    {
+     "n": "Whimix Bowl M",
+     "q": 35,
+     "r": 3500
+    },
+    {
+     "n": "Elote Mediano M",
+     "q": 23,
+     "r": 1610
+    },
+    {
+     "n": "Suerito M",
+     "q": 14,
+     "r": 1400
+    },
+    {
+     "n": "Elote Grande M",
+     "q": 15,
+     "r": 1200
+    },
+    {
+     "n": "Smoothie Mangonada M",
+     "q": 11,
+     "r": 990
+    },
+    {
+     "n": "Smoothie Fresa M",
+     "q": 5,
+     "r": 450
+    }
+   ]
+  },
+  "2026-12-06": {
+   "kind": "mercadito",
+   "total": 13900,
+   "items": [
+    {
+     "n": "Whimix Bowl M",
+     "q": 71,
+     "r": 7100
+    },
+    {
+     "n": "Elote Mediano M",
+     "q": 34,
+     "r": 2380
+    },
+    {
+     "n": "Elote Grande M",
+     "q": 22,
+     "r": 1760
+    },
+    {
+     "n": "Suerito M",
+     "q": 14,
+     "r": 1400
+    },
+    {
+     "n": "Smoothie Mangonada M",
+     "q": 9,
+     "r": 810
+    },
+    {
+     "n": "Smoothie Fresa M",
+     "q": 5,
+     "r": 450
+    }
+   ]
+  },
+  "2026-12-18": {
+   "kind": "mercadito",
+   "total": 13885,
+   "items": [
+    {
+     "n": "Elote Mediano M",
+     "q": 87,
+     "r": 6090
+    },
+    {
+     "n": "Whimix Bowl M",
+     "q": 52,
+     "r": 5200
+    },
+    {
+     "n": "Elote Grande M",
+     "q": 29,
+     "r": 2320
+    },
+    {
+     "n": "Suerito M",
+     "q": 2,
+     "r": 200
+    },
+    {
+     "n": "Frappe Chocolate",
+     "q": 1,
+     "r": 75
+    }
+   ]
+  },
+  "2026-12-19": {
+   "kind": "mercadito",
+   "total": 31220,
+   "items": [
+    {
+     "n": "Whimix Bowl M",
+     "q": 117,
+     "r": 11700
+    },
+    {
+     "n": "Elote Mediano M",
+     "q": 144,
+     "r": 10080
+    },
+    {
+     "n": "Elote Grande M",
+     "q": 103,
+     "r": 8240
+    },
+    {
+     "n": "Suerito M",
+     "q": 12,
+     "r": 1200
+    }
+   ]
+  },
+  "2026-12-20": {
+   "kind": "mercadito",
+   "total": 41200,
+   "items": [
+    {
+     "n": "Whimix Bowl M",
+     "q": 194,
+     "r": 19400
+    },
+    {
+     "n": "Elote Mediano M",
+     "q": 172,
+     "r": 12040
+    },
+    {
+     "n": "Elote Grande M",
+     "q": 122,
+     "r": 9760
+    }
+   ]
   }
  },
  "todaySales": {},
  "trend": [
-  905,
-  895,
   0,
   0,
-  735,
-  765,
+  13885,
+  31220,
+  41200,
+  0,
   0
  ],
  "trendTags": [
   null,
   null,
-  "cerrado",
-  "cerrado",
+  null,
+  null,
   null,
   null,
   null
  ],
  "weeklySales": {
-  "whimix_elote": 22.1,
-  "elote_grande": 8.9,
-  "elote_mediano": 10.3,
-  "whimix_bowl": 0.3,
-  "coca_cola": 7.4,
-  "nieve_mediana": 5.3,
-  "agua_natural": 4.5,
-  "whimix_fruit": 2.1,
-  "smoothie_mangonada": 2.1,
-  "smoothie_limonfresa": 0.8,
-  "nieve_grande": 0.3
+  "whimix_elote": 22.8,
+  "nieve_mediana": 5.0,
+  "smoothie_pinacoco": 0.6,
+  "smoothie_limonfresa": 0.6,
+  "elote_mediano": 10.0,
+  "nieve_grande": 0.6,
+  "smoothie_berries": 0.6,
+  "elote_grande": 4.4,
+  "whimix_bowl": 0.6,
+  "coca_cola": 5.0,
+  "agua_natural": 1.1,
+  "whimix_fruit": 1.7
  },
  "productCost": {
   "nieve_grande": 0.0,
