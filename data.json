@@ -1,18 +1,7 @@
 {
- "generated_at": "2026-12-22T23:25:19.856341+00:00",
+ "generated_at": "2026-12-23T03:28:42.547911+00:00",
  "today_local": "2026-12-22",
  "dailySales": {
-  "2026-11-06": {
-   "kind": "local",
-   "total": 85,
-   "items": [
-    {
-     "n": "Whimix Elote Bowl",
-     "q": 1,
-     "r": 85
-    }
-   ]
-  },
   "2026-11-09": {
    "kind": "local",
    "total": 685,
