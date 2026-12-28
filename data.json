@@ -1,28 +1,7 @@
 {
- "generated_at": "2026-12-27T23:26:04.608627+00:00",
+ "generated_at": "2026-12-28T03:04:16.028767+00:00",
  "today_local": "2026-12-27",
  "dailySales": {
-  "2026-11-11": {
-   "kind": "local",
-   "total": 235,
-   "items": [
-    {
-     "n": "Nieve mediana",
-     "q": 2,
-     "r": 100
-    },
-    {
-     "n": "Elote Grande",
-     "q": 1,
-     "r": 70
-    },
-    {
-     "n": "Elote Mediano",
-     "q": 1,
-     "r": 65
-    }
-   ]
-  },
   "2026-11-12": {
    "kind": "local",
    "total": 1045,
