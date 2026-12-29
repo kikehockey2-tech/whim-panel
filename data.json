@@ -1,33 +1,7 @@
 {
- "generated_at": "2026-12-28T21:37:30.894028+00:00",
+ "generated_at": "2026-12-29T03:59:57.874806+00:00",
  "today_local": "2026-12-28",
  "dailySales": {
-  "2026-11-12": {
-   "kind": "local",
-   "total": 575,
-   "items": [
-    {
-     "n": "Whimix Elote Bowl",
-     "q": 4,
-     "r": 340
-    },
-    {
-     "n": "Elote Grande",
-     "q": 2,
-     "r": 140
-    },
-    {
-     "n": "Elote Mediano",
-     "q": 1,
-     "r": 65
-    },
-    {
-     "n": "Coca cola",
-     "q": 1,
-     "r": 30
-    }
-   ]
-  },
   "2026-11-13": {
    "kind": "local",
    "total": 1150,
