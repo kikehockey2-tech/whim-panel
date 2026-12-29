@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T03:59:57.874806+00:00",
- "today_local": "2026-12-28",
+ "generated_at": "2026-12-29T12:14:20.991519+00:00",
+ "today_local": "2026-12-29",
  "dailySales": {
   "2026-11-13": {
    "kind": "local",
@@ -684,22 +684,21 @@
   null,
   null,
   null,
+  "cerrado",
+  "cerrado",
   null,
-  "cerrado",
-  "cerrado",
   null
  ],
  "weeklySales": {
-  "whimix_elote": 24.0,
-  "nieve_mediana": 5.0,
+  "whimix_elote": 17.0,
+  "nieve_mediana": 4.0,
   "smoothie_pinacoco": 1.0,
   "smoothie_limonfresa": 1.0,
   "elote_mediano": 9.0,
   "nieve_grande": 1.0,
   "smoothie_berries": 1.0,
   "elote_grande": 3.0,
-  "whimix_bowl": 1.0,
-  "coca_cola": 3.0
+  "whimix_bowl": 1.0
  },
  "productCost": {
   "nieve_grande": 0.0,
