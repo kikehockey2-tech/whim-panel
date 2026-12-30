@@ -1,28 +1,7 @@
 {
- "generated_at": "2026-12-29T20:00:10.974024+00:00",
+ "generated_at": "2026-12-30T01:19:07.731833+00:00",
  "today_local": "2026-12-29",
  "dailySales": {
-  "2026-11-13": {
-   "kind": "local",
-   "total": 625,
-   "items": [
-    {
-     "n": "Whimix Elote Bowl",
-     "q": 5,
-     "r": 425
-    },
-    {
-     "n": "Elote Mediano",
-     "q": 2,
-     "r": 130
-    },
-    {
-     "n": "Smoothie Mangonada",
-     "q": 1,
-     "r": 70
-    }
-   ]
-  },
   "2026-11-17": {
    "kind": "local",
    "total": 1045,
