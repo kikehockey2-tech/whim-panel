@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T03:28:29.134279+00:00",
- "today_local": "2026-12-31",
+ "generated_at": "2027-01-01T11:42:15.685342+00:00",
+ "today_local": "2027-01-01",
  "dailySales": {
   "2026-11-17": {
    "kind": "local",
@@ -650,9 +650,9 @@
   0
  ],
  "trendTags": [
+  "cerrado",
+  "cerrado",
   null,
-  "cerrado",
-  "cerrado",
   null,
   null,
   null,
@@ -663,10 +663,8 @@
   "nieve_mediana": 2.0,
   "smoothie_pinacoco": 1.0,
   "smoothie_limonfresa": 1.0,
-  "elote_mediano": 3.0,
-  "nieve_grande": 1.0,
-  "smoothie_berries": 1.0,
-  "elote_grande": 1.0
+  "elote_mediano": 1.0,
+  "nieve_grande": 1.0
  },
  "productCost": {
   "nieve_grande": 0.0,
